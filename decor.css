@@ -1,0 +1,19 @@
+h1 {
+    color: brown;
+}
+span {
+    color: green;
+}
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+text-decoration: underline;
+font-style: italic;
+}
+div {
+    border:5px solid pink ;
+    border-radius: 50px;
+    margin:20px;
+    padding: 50px;
+    width: 500px;
+    height: 300px;
+}

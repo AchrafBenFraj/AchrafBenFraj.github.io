@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portfolio</title>
+    <style>
+      body {
+        margin: 0; /*hedi taamelha pelin ecran maaneha kober page*/.   B 
+        font-family: Arial, sans-serif;
+        background-color: rgb(0, 0, 0);
+      }
+      header { background-color: rgb(126, 126, 98);
+         color: white;
+          padding: 10px 30px; 
+          display: flex;
+           justify-content: space-between; 
+           align-items: center; } 
+      header h1 {
+        font-size: 30px;
+}
+    
+      nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex; /*hedi trodeha mestwiya */
+        gap: 20px; /*espace binetehom*/
+      }
+      nav ul li a {
+    text-decoration: double;
+    color: white;
+    font-weight: 500;
+    text-transform: uppercase;
+    
+}
+nav ul li a:hover {
+    color: #00bfff  
+ 
+}
+      #about {
+        text-align: center;
+        color: maroon;
+        border: 10px solid rgb(42, 40, 40);
+        padding: 50px;
+        margin: 40px;
+        font-style: italic;
+        box-shadow: 2px 2px 10px rgba(42, 40, 40);
+        background-color: #cdbcbc;
+      }
+      #about h3 {
+        font-size: 35px;
+
+        color: #333;
+      }
+      #about h3 {
+        font-size: 35px;
+
+        color: #333;
+      }
+
+      mark {
+        background-color: gold;
+        color: black;
+        padding: 2px 4px;
+        border-radius: 4px;
+      }
+      #Competence {
+        text-align: center;
+        color: maroon;
+        border: 10px solid rgb(42, 40, 40);
+        padding: 50px;
+        margin: 40px;
+        font-style: italic;
+        box-shadow: 2px 2px 10px rgba(42, 40, 40);
+        background-color: #cdbcbc;
+      }
+      #Competence h3 {
+        margin-top: 20px;
+        color: #444;
+        font-style: italic;
+      }
+
+      #Competence h2 {
+        font-size: 35px;
+
+        color: #333;
+      }
+      #objective {
+        text-align: center;
+        color: maroon;
+        border: 10px solid rgb(42, 40, 40);
+        padding: 50px;
+        margin: 40px;
+        font-style: italic;
+        box-shadow: 2px 2px 10px rgba(42, 40, 40);
+        background-color: #cdbcbc;
+      }
+
+      #objective h3 {
+        font-size: 35px;
+
+        color: #333;
+      }
+      #Competence h3 {
+        margin-top: 20px;
+        color: #444;
+        font-style: italic;
+      }
+      #contact{
+        text-align: center;
+        color: maroon;
+        border: 10px solid rgb(42, 40, 40);
+        padding: 50px;
+        margin: 40px;
+        font-style: italic;
+        box-shadow: 2px 2px 10px rgba(42, 40, 40);
+        background-color: #cdbcbc;
+      }
+      #contact h3 {
+        font-size: 35px;
+
+color: #333;
+      }
+      form div {
+  margin-bottom: 15px;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: maroon;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: darkred;
+}
+
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Portfolio Achraf Ben Fraj</h1>
+      <nav>
+        <ul>
+          <li><a href="#about"> À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#Competence">Compétence</a></li>
+          <li><a href="#objective">Objective</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="about">
+        <h3>À propos</h3>
+        <img src="111.jpeg" alt="Photo de Machref" style="width:150px; float:left; margin-right:20px;border-radius: 20%;">
+
+  <p>
+    Je suis Machref, étudiant passionné par la finance et l'informatique.
+    J'entre en L2 MIAGE à Nancy. J'ai des bases en HTML/CSS et je
+    progresse en Java & SQL.
+  </p>
+  <br />
+  <p>
+    <mark>Mon objectif : construire des applications robustes et utiles.</mark>
+  </p>
+  <br />
+  <p>HTML CSS Java (débutant+) SQL (bases)</p>
+  <br />
+
+  <div>
+    <h3>Infos rapides</h3>
+    <ul>
+      <li>Basé à Nancy (France)</li>
+      <li>Objectifs: alternance/stage en finance IT</li>
+      <li>Intérêts: data, web, systèmes d'info</li>
+    </ul>
+        </div>
+      </section>
+      <section id="Competence">
+        <h2>Compétences</h2>
+        <h3>Front-end</h3>
+        <ul>
+          <li>Structures sémantiques</li>
+          <li>Flexbox & Grid</li>
+          <li>Responsive design</li>
+        </ul>
+        <h3>Back-end (bases)</h3>
+        <ul>
+          <li>Java (POO)</li>
+          <li>Notions d'API</li>
+          <li>SQL (SELECT, INSERT, UPDATE, DELETE, JOINS)</li>
+        </ul>
+
+        <h3>Gestion, Finance & Comptabilité</h3>
+        <ul>
+          <li>Analyse financière et lecture de bilans</li>
+          <li>Gestion budgétaire et contrôle de gestion</li>
+          <li>Principes de comptabilité générale</li>
+          <li>Gestion des entreprises et organisation</li>
+        </ul>
+
+        <h3>Soft skills</h3>
+        <ul>
+          <li>Communication</li>
+          <li>Relation client</li>
+          <li>Rigueur et esprit d'équipe</li>
+        </ul>
+      </section>
+      <section id="objective">
+        <h3>Objectif</h3>
+        <p>
+          Devenir <strong>ingénieur en informatique</strong> spécialisé en
+          développement d’applications et systèmes d’information, en reliant mes
+          bases en <em>finance/gestion</em> et en tech.
+        </p>
+        <ul>
+          <li>Créer des applications web & mobiles utiles.</li>
+          <li>Renforcer Java, SQL et technologies web.</li>
+          <li>Gagner de l’expérience via stages/alternance.</li>
+        </ul>
+      </section>
+            
+          <section id="contact">
+            <h3>Contact</h3>
+           <form id="contact-form" action="message.html " method="post">
+              <div>
+                <label for="email">Email *</label>
+                <input id="email" name="email" type="email" placeholder="achrefbenfraj16@email.com" required />
+              </div>
+          
+              <div>
+                <label for="phone">Numéro de téléphone</label>
+                <input id="phone" name="phone" type="tel" placeholder="+33 7 45 62 54 46" />
+              </div>
+          
+              <div>
+                <label for="message">Message *</label>
+                <textarea id="message" name="message"  placeholder="Votre message..." required></textarea>
+              </div>
+          <div> 
+                  <label for="">D. de naiss</label>
+            <input type="date" name="D. de naiss" id="D. de naiss" required></div><br>
+            <div>
+                <p>sexe</p>
+                <input type="radio" name="sexe" id="f"><label for="f">female</label>
+                <input type="radio" name="sexe" id="m"><label for="m">male</label><br>
+            </div><br>
+          <br>
+          
+          
+          <div>
+            <label for="niveau">choisir votre niveau</label>
+            <select name="niveau" id="niveau">
+                <optgroup label="niveau ">
+                <option value="bac">bac</option>
+                <option value="bac+1">bac+1</option>
+                <option value="bac+2">bac+2</option>
+                <option value="bac+3">bac+3</option>
+                <option value="bac+4">bac+4</option>
+                <option value="bac+5">bac+5</option>
+            </optgroup>
+           </div>
+           <br>
+<br>
+                <div>
+                    <p>message</p>
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message"  placeholder="Votre message..." required></textarea>
+                  </div><br>
+
+
+
+                  <div>
+                <input id="consent" type="checkbox" required />
+                <label for="consent">J'accepte d'être recontacté(e) *</label>
+              </div>
+          
+              <button type="submit">Envoyer</button>
+              
+            </form>
+          </section>
+    </main>
+  </body>
+</html>
